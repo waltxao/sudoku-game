@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数独 - Walt Design</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="container">
+        <!-- 标题 -->
+        <header>
+            <div class="logo">
+                <img src="logo.svg" alt="Walt">
+            </div>
+            <h1>🧩 数独</h1>
+            <p class="subtitle">Walt Design</p>
+        </header>
+
+        <!-- 游戏信息 -->
+        <div class="game-info">
+            <div class="difficulty-selector">
+                <button class="diff-btn active" data-level="easy">简单</button>
+                <button class="diff-btn" data-level="medium">中等</button>
+                <button class="diff-btn" data-level="hard">困难</button>
+            </div>
+            <div class="timer">
+                <span>⏱️</span>
+                <span id="time">00:00</span>
+            </div>
+        </div>
+
+        <!-- 数独网格 -->
+        <div class="sudoku-board" id="board">
+            <!-- 81个格子将由JS生成 -->
+        </div>
+
+        <!-- 数字键盘 -->
+        <div class="number-pad" id="numpad">
+            <button class="num-btn" data-num="1">1</button>
+            <button class="num-btn" data-num="2">2</button>
+            <button class="num-btn" data-num="3">3</button>
+            <button class="num-btn" data-num="4">4</button>
+            <button class="num-btn" data-num="5">5</button>
+            <button class="num-btn" data-num="6">6</button>
+            <button class="num-btn" data-num="7">7</button>
+            <button class="num-btn" data-num="8">8</button>
+            <button class="num-btn" data-num="9">9</button>
+        </div>
+
+        <!-- 操作按钮 -->
+        <div class="actions">
+            <button class="action-btn" id="newGame">🎮 新游戏</button>
+            <button class="action-btn" id="undo">↩️ 撤销</button>
+            <button class="action-btn" id="erase">🧹 清除</button>
+            <button class="action-btn" id="hint">💡 提示</button>
+        </div>
+
+        <!-- 消息提示 -->
+        <div class="message" id="message"></div>
+    </div>
+
+    <footer>
+        <p>© 2026 Walt Design | 数独游戏</p>
+    </footer>
+
+    <script src="js/sudoku.js"></script>
+</body>
+</html>
